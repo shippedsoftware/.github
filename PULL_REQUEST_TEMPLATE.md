@@ -1,13 +1,32 @@
 <!--
-  Thanks for contributing!
+Keep this PR short. The diff shows the details; this only says what changed and why.
 
-  Provide a description of your changes below and a general summary in the title
+- What & why: max 2 sentences. The problem, then the change.
+- Changes: one bullet per user-visible change, grouped by file/area. Max 6 bullets. No paragraphs, nested bullets, or walkthroughs of the diff.
+- Checks: only what you actually ran or observed. Name the command or check and its result.
+- Not checked: what still needs a live/manual test, and where. Delete the section if none.
 
-  Please look at the following checklist to ensure that your PR can be accepted quickly:
+Plain words. Name files and commands. Cut filler ("improves", "robust", "ensures", "various"), sign-offs, emojis, etc.
+Delete these comments before opening!
 -->
 
-# Pull Request
+## What & why
 
-## Description
+<!-- Problem, then the change. Max 2 sentences. -->
 
-<!--- Describe your changes in detail -->
+## Changes
+
+<!--
+- `path/to/file`: what changed for the user
+-->
+
+## Checks
+
+<!--
+- `command` passes
+- Checked <behavior> on <setup>
+-->
+
+## Not checked
+
+<!-- What still needs testing, and where. Delete if none. -->
