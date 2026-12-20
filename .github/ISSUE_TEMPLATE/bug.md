@@ -15,7 +15,6 @@ Keep this issue short. Say what broke and how to see it. Leave the fix to the PR
 - Notes: suspected cause (marked as a guess), workarounds, links. Delete if none.
 
 Plain words. Write what you saw, not guesses about the cause.
-Delete these comments before opening!
 -->
 
 ## What happened
