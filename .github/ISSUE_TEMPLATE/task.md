@@ -13,7 +13,6 @@ Keep this issue short. Say what's needed and how we'll know it's done. Leave the
 - Notes: links, files, constraints, what's out of scope. Delete the section if none.
 
 Plain words. Name files and commands. Cut filler ("improve", "robust", "ensure", "various"), sign-offs, emojis, etc.
-Delete these comments before opening!
 -->
 
 ## What & why

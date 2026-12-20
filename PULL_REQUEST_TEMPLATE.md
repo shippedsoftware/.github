@@ -7,7 +7,6 @@ Keep this PR short. The diff shows the details; this only says what changed and 
 - Not checked: what still needs a live/manual test, and where. Delete the section if none.
 
 Plain words. Name files and commands. Cut filler ("improves", "robust", "ensures", "various"), sign-offs, emojis, etc.
-Delete these comments before opening!
 -->
 
 ## What & why
